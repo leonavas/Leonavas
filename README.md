@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  And for WhatsApp, try <b><a href="https://github.com/leonavas/whatstui">whatstui</a></b>: WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui/blob/master/assets/promo.mp4">Watch the promo</a>.
+  And for WhatsApp, try <b><a href="https://github.com/leonavas/whatstui">whatstui</a></b>: WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui#promo">Watch the promo</a>.
 </p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
