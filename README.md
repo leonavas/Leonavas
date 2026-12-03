@@ -27,16 +27,6 @@
   If you live in the terminal and use Slack every day, as I do, try <b><a href="https://github.com/leonavas/slick">slick</a></b>: an ultrafast Slack client for the terminal, one small Rust binary. <a href="https://slick.leonavas.com">Watch the trailer</a>.
 </p>
 
-<br />
-
-<p align="center">
-  <a href="https://github.com/leonavas/whatstui"><img src="assets/featured/whatstui.webp" width="820" alt="whatstui: WhatsApp in your terminal, built in Rust" /></a>
-</p>
-
-<p align="center">
-  And for WhatsApp, try <b><a href="https://github.com/leonavas/whatstui">whatstui</a></b>: WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui#promo">Watch the promo</a>.
-</p>
-
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
 <p align="center" style="font-size: 16px;">
@@ -68,7 +58,11 @@
 <h3 align="center" style="font-size: 18px; margin-top: 30px;">TUI Apps</h3>
 
 <p align="center">
-  <a href="https://github.com/leonavas/whatstui"><img src="assets/cards/whatstui.svg" /></a>
+  <a href="https://github.com/leonavas/whatstui"><img src="assets/featured/whatstui.webp" width="820" alt="whatstui: WhatsApp in your terminal, built in Rust" /></a>
+</p>
+
+<p align="center">
+  If you live in the terminal and use WhatsApp every day, as I do, try <b><a href="https://github.com/leonavas/whatstui">whatstui</a></b>: WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui#promo">Watch the promo</a>.
 </p>
 
 <h3 align="center" style="font-size: 18px; margin-top: 30px;">Omarchy Plugins &amp; Themes</h3>
