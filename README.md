@@ -19,8 +19,6 @@
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
-<h2 align="center">TUI Apps</h2>
-
 <h3 align="center"><a href="https://github.com/leonavas/slick">slick</a></h3>
 
 <p align="center">
@@ -31,23 +29,11 @@
   <a href="https://github.com/leonavas/slick"><img src="assets/featured/slick.webp" width="820" alt="slick: Slack, in your terminal" /></a>
 </p>
 
-<br />
-
-<h3 align="center"><a href="https://github.com/leonavas/whatstui">whatstui</a></h3>
-
-<p align="center">
-  WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui#promo">Watch the promo</a>.
-</p>
-
-<p align="center">
-  <a href="https://github.com/leonavas/whatstui"><img src="assets/featured/whatstui.webp" width="820" alt="whatstui: WhatsApp in your terminal, built in Rust" /></a>
-</p>
-
-<br />
-
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
-<h2 align="center">Omarchy Apps</h2>
+<p align="center" style="font-size: 16px;">
+  Some plugins for people who love Omarchy:
+</p>
 
 <h3 align="center"><a href="https://github.com/leonavas/omawhats">Omawhats</a></h3>
 
@@ -71,11 +57,21 @@
   <a href="https://github.com/leonavas/omaslack"><img src="assets/featured/omaslack.webp" width="820" alt="Omaslack: Slack inside the Omarchy shell" /></a>
 </p>
 
-<br />
+<hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
+
+<h3 align="center"><a href="https://github.com/leonavas/whatstui">whatstui</a></h3>
+
+<p align="center">
+  WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui#promo">Watch the promo</a>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/leonavas/whatstui"><img src="assets/featured/whatstui.webp" width="820" alt="whatstui: WhatsApp in your terminal, built in Rust" /></a>
+</p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
-<h2 align="center">Omarchy Plugins &amp; Themes</h2>
+<h3 align="center" style="font-size: 18px; margin-top: 30px;">Omarchy Plugins &amp; Themes</h3>
 
 <table align="center">
   <tr><td><a href="https://github.com/leonavas/omarchy-slack"><b>slack</b></a></td><td>Slack in the bar: badges, hover preview and reactions</td></tr>
