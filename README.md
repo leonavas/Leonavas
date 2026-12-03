@@ -27,6 +27,16 @@
   If you live in the terminal and use Slack every day, as I do, try <b><a href="https://github.com/leonavas/slick">slick</a></b>: an ultrafast Slack client for the terminal, one small Rust binary. <a href="https://slick.leonavas.com">Watch the trailer</a>.
 </p>
 
+<br />
+
+<p align="center">
+  <a href="https://github.com/leonavas/whatstui"><img src="assets/featured/whatstui.webp" width="820" alt="whatstui: WhatsApp in your terminal, built in Rust" /></a>
+</p>
+
+<p align="center">
+  And for WhatsApp, try <b><a href="https://github.com/leonavas/whatstui">whatstui</a></b>: WhatsApp in your terminal, built in Rust. Keyboard-first, with search, reactions, voice notes and a photo viewer. <a href="https://github.com/leonavas/whatstui/blob/master/assets/promo.mp4">Watch the promo</a>.
+</p>
+
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
 <p align="center" style="font-size: 16px;">
@@ -67,7 +77,6 @@
   <tr><td><a href="https://github.com/leonavas/omarchy-slack"><b>slack</b></a></td><td>Slack in the bar: badges, hover preview and reactions</td></tr>
   <tr><td><a href="https://github.com/leonavas/omarchy-whatsapp"><b>whatsapp</b></a></td><td>WhatsApp as a tray icon with an unread dot</td></tr>
   <tr><td><a href="https://github.com/leonavas/omarchy-whatsapp-tui"><b>whatsapp-tui</b></a></td><td>Bar widget for WhatsTUI</td></tr>
-  <tr><td><a href="https://github.com/leonavas/omarchy-calendar"><b>calendar</b></a></td><td>Google Calendar in the bar, with a day/week popup</td></tr>
   <tr><td><a href="https://github.com/leonavas/omarchy-dock"><b>dock</b></a></td><td>Open windows as icons, in on-screen order</td></tr>
   <tr><td><a href="https://github.com/leonavas/omarchy-mouse"><b>mouse</b></a></td><td>Mouse battery and pointer sensitivity</td></tr>
   <tr><td><a href="https://github.com/leonavas/omarchy-astroa50"><b>astroa50</b></a></td><td>Astro A50 battery, EQ, mic and mix</td></tr>
