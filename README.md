@@ -9,7 +9,7 @@
 </p>
 
 <p align="center" style="font-size: 16px;">
-  Hello, my name is Leonavas and I am Head of Engineering at Febrafar, where I lead multiple teams and am technically responsible for all of Febrafar's products.
+  Hello, my name is Leonavas and I am Head of Engineering at Febrafar, where I lead multiple teams and help build all of Febrafar's products.
 </p>
 
 <p align="center">
