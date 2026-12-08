@@ -31,18 +31,6 @@
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
-<h3 align="center"><a href="https://pragma.leonavas.com">pragma</a></h3>
-
-<p align="center">
-  The web framework for agents, with rules they can't bend. Native HTML, CSS and JS, checked by one Rust CLI. <a href="https://github.com/leonavas/pragma">GitHub repo</a> · <a href="https://pragma.leonavas.com">Visit the site</a>.
-</p>
-
-<p align="center">
-  <a href="https://pragma.leonavas.com"><img src="assets/featured/pragma.webp" width="820" alt="pragma: native web apps, with rules an agent can't bend" /></a>
-</p>
-
-<hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
-
 <p align="center" style="font-size: 16px;">
   Some plugins for people who love Omarchy:
 </p>
@@ -79,6 +67,18 @@
 
 <p align="center">
   <a href="https://github.com/leonavas/whatstui"><img src="assets/featured/whatstui.webp" width="820" alt="whatstui: WhatsApp in your terminal, built in Rust" /></a>
+</p>
+
+<hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
+
+<h3 align="center"><a href="https://pragma.leonavas.com">pragma</a></h3>
+
+<p align="center">
+  The web framework for agents, with rules they can't bend. Native HTML, CSS and JS, checked by one Rust CLI. <a href="https://github.com/leonavas/pragma">GitHub repo</a> · <a href="https://pragma.leonavas.com">Visit the site</a>.
+</p>
+
+<p align="center">
+  <a href="https://pragma.leonavas.com"><img src="assets/featured/pragma.webp" width="820" alt="pragma: native web apps, with rules an agent can't bend" /></a>
 </p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
