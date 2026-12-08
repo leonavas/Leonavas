@@ -19,24 +19,26 @@
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
-<h3 align="center"><a href="https://github.com/leonavas/slick">slick</a></h3>
+<h3 align="center"><a href="https://slick.leonavas.com">slick</a></h3>
 
 <p align="center">
-  An ultrafast Slack client for the terminal, one small Rust binary. <a href="https://slick.leonavas.com">Watch the trailer</a>.
+  An ultrafast Slack client for the terminal, one small Rust binary. <a href="https://github.com/leonavas/slick">GitHub repo</a> · <a href="https://slick.leonavas.com">Watch the trailer</a>.
 </p>
 
 <p align="center">
-  <a href="https://github.com/leonavas/slick"><img src="assets/featured/slick.webp" width="820" alt="slick: Slack, in your terminal" /></a>
+  <a href="https://slick.leonavas.com"><img src="assets/featured/slick.webp" width="820" alt="slick: Slack, in your terminal" /></a>
 </p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
+<h3 align="center"><a href="https://pragma.leonavas.com">pragma</a></h3>
+
 <p align="center">
-  <a href="https://pragma.leonavas.com"><img src="assets/featured/pragma.webp" width="820" alt="pragma: native web apps, with rules an agent can't bend" /></a>
+  The web framework for agents, with rules they can't bend. Native HTML, CSS and JS, checked by one Rust CLI. <a href="https://github.com/leonavas/pragma">GitHub repo</a> · <a href="https://pragma.leonavas.com">Visit the site</a>.
 </p>
 
 <p align="center">
-  If you build web apps with coding agents, as I do, try <b><a href="https://github.com/leonavas/pragma">pragma</a></b>: the web framework for agents, with rules they can't bend. Native HTML, CSS and JS, checked by one Rust CLI. <a href="https://pragma.leonavas.com">Visit the site</a>.
+  <a href="https://pragma.leonavas.com"><img src="assets/featured/pragma.webp" width="820" alt="pragma: native web apps, with rules an agent can't bend" /></a>
 </p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
@@ -55,7 +57,7 @@
   <a href="https://github.com/leonavas/omawhats"><img src="assets/featured/omawhats.webp" width="820" alt="Omawhats: WhatsApp inside the Omarchy shell" /></a>
 </p>
 
-<br />
+<hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
 <h3 align="center"><a href="https://github.com/leonavas/omaslack">Omaslack</a></h3>
 
