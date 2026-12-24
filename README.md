@@ -9,7 +9,7 @@
 </p>
 
 <p align="center" style="font-size: 16px;">
-  Hello, my name is Leonavas and I am Head of Engineering at Febrafar, where I lead multiple teams and help build all of Febrafar's products.
+  Hi, I'm Leonavas. As Head of Engineering at Febrafar, I lead several engineering teams and help build every product we ship.
 </p>
 
 <p align="center">
@@ -18,6 +18,11 @@
 </p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
+
+<p align="center">
+  Outside of work, I build tools for the terminal, Omarchy, and the web.<br>
+  Here are some of the open source projects I maintain.
+</p>
 
 <h3 align="center"><a href="https://slick.leonavas.com">slick</a></h3>
 
@@ -30,10 +35,6 @@
 </p>
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
-
-<p align="center" style="font-size: 16px;">
-  Some plugins for people who love Omarchy:
-</p>
 
 <h3 align="center"><a href="https://github.com/leonavas/omawhats">Omawhats</a></h3>
 
