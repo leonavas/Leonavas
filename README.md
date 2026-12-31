@@ -84,6 +84,18 @@
 
 <hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
 
+<h3 align="center"><a href="https://github.com/leonavas/veincast">veincast</a></h3>
+
+<p align="center">
+  Your Android screen on the computer, for you and your AI agents. A faster rewrite of the scrcpy client, with a text mode that lets agents read and tap the phone. No app to install on the phone.
+</p>
+
+<p align="center">
+  <a href="https://github.com/leonavas/veincast"><img src="assets/featured/veincast.webp" width="820" alt="veincast: your Android screen on your computer, for you and your agents" /></a>
+</p>
+
+<hr style="width:50%; border:none; border-top:1px solid #eaeaea; margin: 30px auto;">
+
 <h3 align="center" style="font-size: 18px; margin-top: 30px;">Omarchy Plugins &amp; Themes</h3>
 
 <table align="center">
